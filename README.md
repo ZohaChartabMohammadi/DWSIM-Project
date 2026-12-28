@@ -34,7 +34,7 @@ The mass balance was verified.
 ## 5. Screenshots
 
 ### Software Version
-![DWSIM Version](screenshots/version.png)
+![DWSIM Version](screenshots/version.png.png)
 
 ### Thermodynamic Property Packages
 ![Property Packages](screenshots/property_packages.png)
