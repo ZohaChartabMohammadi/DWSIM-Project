@@ -1,31 +1,46 @@
 # DWSIM-Project
 DWSIM installation and basic process simulation.
 
-## Overview
-This project documents the installation and basic operation of DWSIM, an open-source chemical process simulator.
+# DWSIM Process Simulation
 
-## Software Information
-- Software: DWSIM
-- Version: 11.1.0
-- Operating System: Windows 11
+## 1. Software Information
+- **Software:** DWSIM
+- **Version:** 11.1.0
+- **Operating System:** Windows 11
 
-## Simulation
-- Sample: Flowsheet Unit Operation Sample
-- Thermodynamic Package: Peng-Robinson (PR)
-- Solver Status: Successfully Calculated
+## 2. Simulation Details
+- **Sample:** Flowsheet Unit Operation Sample
+- **Thermodynamic Package:** Peng-Robinson (PR)
+- **Solver Status:** Successfully Calculated
 
-## Results
-The sample flowsheet was successfully solved. The material stream results were examined, and the mass balance was verified.
-
-## Thermodynamic Packages
+## 3. Thermodynamic Property Packages
 The available property packages were explored, including:
 - Peng-Robinson (PR)
 - Soave-Redlich-Kwong (SRK)
 - UNIQUAC
 - UNIFAC
 
-## Screenshots
-Screenshots of the software version, thermodynamic settings, and successfully calculated flowsheet are included in the `screenshots` folder.
+## 4. Simulation Results
+The sample flowsheet was successfully solved. The calculated stream properties were examined.
 
-## What I Learned
-I learned how to install DWSIM, explore thermodynamic property packages, open an example flowsheet, run a process simulation, and examine calculated stream properties and mass balances.
+**Mass Balance:**
+
+Mass In = 3.0 kg/s
+
+Mass Out = 0.74728 + 2.25272 = 3.0 kg/s
+
+The mass balance was verified.
+
+## 5. Screenshots
+
+### Software Version
+![DWSIM Version](screenshots/version.png)
+
+### Thermodynamic Property Packages
+![Property Packages](screenshots/property_packages.png)
+
+### Solved Flowsheet
+![Solved Flowsheet](screenshots/flowsheet_solved.png)
+
+## 6. What I Learned
+I learned how to install DWSIM, explore thermodynamic models, run a sample process simulation, and verify material balance calculations.
